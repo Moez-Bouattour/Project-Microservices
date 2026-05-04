@@ -76,7 +76,7 @@ public class PatientService {
 
         Patient p = get(id);
 
-            List<AppointmentDTO> app = client.getAppointments(p.getId());
+        List<AppointmentDTO> app = client.getAppointments(p.getId());
 
         // injecter patient + doctor
         app.forEach(a -> {
